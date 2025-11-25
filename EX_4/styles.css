@@ -1,0 +1,32 @@
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #eee;
+}
+.content span {
+  padding: 1rem 2rem;
+  border-radius: 10px;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+.small {
+  background: red;
+  color: white;
+  display: none; 
+}
+.big {
+  background: green;
+  color: white;
+  display: inline-block; 
+}
+@media only screen and (max-width: 600px) {
+  .big {
+    display: none;   
+  }
+  .small {
+    display: inline-block; 
+  }
+}
